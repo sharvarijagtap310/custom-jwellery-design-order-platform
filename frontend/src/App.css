@@ -1,0 +1,202 @@
+
+/* Main Theme */
+:root {
+  font-family: "Segoe UI", sans-serif;
+  color: #392c25;
+  background: #faf7f1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #faf7f1;
+  min-height: 100vh;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  background: #fffdf9;
+  border-bottom: 1px solid #e9dfce;
+}
+
+nav h2 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  color: #8b672f;
+  letter-spacing: 1px;
+}
+
+nav div {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #49382b;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #b38a45;
+}
+
+/* Login and Register */
+.auth-container {
+  width: 420px;
+  max-width: 90%;
+  margin: 75px auto;
+  padding: 45px 38px;
+  background: #fffdf9;
+  border: 1px solid #eadfcf;
+  border-radius: 12px;
+  box-shadow: 0 12px 35px rgba(73, 56, 43, 0.08);
+  text-align: center;
+}
+
+.auth-container h1 {
+  font-family: Georgia, serif;
+  color: #8b672f;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.auth-container p {
+  color: #8a7b6c;
+  margin-bottom: 25px;
+}
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ded2c1;
+  border-radius: 6px;
+  background: #fffefa;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #b38a45;
+  box-shadow: 0 0 0 3px rgba(179, 138, 69, 0.12);
+}
+
+/* Buttons */
+button {
+  padding: 13px 22px;
+  background: #98743d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #725329;
+  transform: translateY(-2px);
+}
+
+/* Customer Dashboard */
+.dashboard-container {
+  min-height: 100vh;
+  background: #faf7f1;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: #fffdf9;
+  border-bottom: 1px solid #eadfcf;
+}
+
+.dashboard-header h2 {
+  font-family: Georgia, serif;
+  color: #8b672f;
+}
+
+.dashboard-content {
+  padding: 55px 7%;
+}
+
+.dashboard-content h1 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  color: #49382b;
+  margin-bottom: 10px;
+}
+
+.dashboard-content > p {
+  color: #8a7b6c;
+  margin-bottom: 35px;
+}
+
+.dashboard-stats {
+  background: #fffdf9;
+  border: 1px solid #eadfcf;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  overflow-x: auto;
+}
+
+.dashboard-stats h3 {
+  color: #8b672f;
+  margin-bottom: 15px;
+}
+
+.dashboard-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 20px;
+}
+
+.dashboard-menu button {
+  min-height: 90px;
+  font-size: 16px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  nav {
+    padding: 18px 5%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  nav h2 {
+    font-size: 20px;
+  }
+
+  .auth-container {
+    margin: 45px auto;
+    padding: 30px 22px;
+  }
+
+  .dashboard-content {
+    padding: 35px 5%;
+  }
+
+  .dashboard-content h1 {
+    font-size: 27px;
+  }
+}
