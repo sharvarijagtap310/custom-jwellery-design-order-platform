@@ -36,14 +36,17 @@ public class SecurityConfig {
         return new BCryptPasswordEncoder();
     }
 
-    // CORS Configuration for React Frontend
+    // CORS Configuration for Local and Deployed React Frontend
     @Bean
     public CorsConfigurationSource corsConfigurationSource() {
 
         CorsConfiguration configuration = new CorsConfiguration();
 
         configuration.setAllowedOrigins(
-            Arrays.asList("http://localhost:5173")
+            Arrays.asList(
+                "http://localhost:5173",
+                "https://custom-jwellery-platform.vercel.app"
+            )
         );
 
         configuration.setAllowedMethods(
